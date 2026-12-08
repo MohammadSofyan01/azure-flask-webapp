@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About - CloudTask</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav>
+        <strong>CloudTask Portal</strong>
+        <div>
+            <a href="/">Home</a>
+            <a href="/tasks">Task Manager</a>
+            <a href="/about">About</a>
+        </div>
+    </nav>
+    <div class="container">
+        <h1>About This Application</h1>
+        <p>This Python Flask application demonstrates continuous deployment from GitHub to Azure App Service.</p>
+        <div class="card">
+            <p><strong>Stack:</strong> Python 3, Flask, Gunicorn, HTML5/CSS3</p>
+            <p><strong>CI/CD Pipeline:</strong> GitHub Actions to Azure Web App</p>
+        </div>
+    </div>
+</body>
+</html>
